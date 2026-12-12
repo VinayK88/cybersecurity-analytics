@@ -29,10 +29,6 @@ A portfolio of Jupyter notebook projects spanning identity, network, email, DNS,
 
 Every notebook is deterministic, runs offline, and uses synthetic non-sensitive data. Each one pairs an inspectable NumPy/Pandas baseline with polished static visuals, a project-appropriate ML or graph extension, concise analyst takeaways, executable checks, and practical next steps.
 
-## [Five defensive Python tools](security-tools/)
-
-Run access reviews, check log continuity, assess restore readiness, plan certificate renewals and track incident acknowledgments with the Python standard library. [View the sample findings](security-tools/report.md).
-
 ## 60-second reviewer path
 
 Short on time? Review the collection in this order:
